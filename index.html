@@ -1,0 +1,306 @@
+﻿<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Заработок в Minecraft: Ваш Путь к Успеху</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@300;400;600;700&family=Montserrat:wght@700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --primary-color: #007bff;
+            --secondary-color: #6c757d;
+            --light-gray: #f8f9fa;
+            --dark-gray: #343a40;
+            --border-color: #dee2e6;
+            --hover-bg: #e9ecef;
+        }
+
+        body {
+            font-family: 'Open Sans', sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #ffffff;
+            color: #495057;
+            line-height: 1.7;
+            letter-spacing: 0.01em;
+        }
+
+        .container {
+            max-width: 1140px;
+            margin: 40px auto;
+            padding: 30px;
+            background-color: var(--light-gray);
+            border-radius: 10px;
+            box-shadow: 0 5px 20px rgba(0, 0, 0, 0.08);
+        }
+
+        h1 {
+            font-family: 'Montserrat', sans-serif;
+            color: var(--dark-gray);
+            text-align: center;
+            font-size: 2.8em;
+            margin-bottom: 20px;
+            letter-spacing: -0.02em;
+        }
+
+        h2 {
+            color: var(--primary-color);
+            font-family: 'Montserrat', sans-serif;
+            font-size: 2em;
+            margin-top: 40px;
+            margin-bottom: 25px;
+            border-bottom: 3px solid var(--primary-color);
+            padding-bottom: 10px;
+            display: inline-block;
+        }
+
+        p {
+            font-size: 1.1em;
+            margin-bottom: 20px;
+            color: #6c757d;
+        }
+
+        ul {
+            list-style: none;
+            padding: 0;
+        }
+
+        .service-item {
+            display: flex;
+            align-items: center;
+            margin-bottom: 15px;
+            padding: 15px 20px;
+            border: 1px solid var(--border-color);
+            border-radius: 8px;
+            background-color: #ffffff;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+        }
+
+        .service-item:hover {
+            background-color: var(--hover-bg);
+            border-color: var(--primary-color);
+            transform: translateY(-3px);
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+        }
+
+        .service-icon {
+            font-size: 1.8em;
+            color: var(--primary-color);
+            margin-right: 20px;
+            flex-shrink: 0; /* Предотвращает сжатие иконки */
+        }
+
+        .service-text {
+            font-size: 1.1em;
+            flex-grow: 1; /* Позволяет тексту занимать оставшееся пространство */
+        }
+
+        .service-text strong {
+            color: var(--dark-gray);
+        }
+
+        .cta-button {
+            display: block;
+            width: fit-content;
+            margin: 40px auto;
+            padding: 15px 30px;
+            background-color: var(--primary-color);
+            color: #fff !important; /* Важно для переопределения стандартных стилей ссылок */
+            font-size: 1.2em;
+            font-weight: 600;
+            text-align: center;
+            border-radius: 7px;
+            transition: background-color 0.3s ease, transform 0.3s ease;
+            box-shadow: 0 4px 15px rgba(0, 123, 255, 0.3);
+        }
+
+        .cta-button:hover {
+            background-color: #0056b3;
+            transform: translateY(-2px);
+            text-decoration: none;
+        }
+
+        /* Пример иконок (используйте Font Awesome или аналогичную библиотеку) */
+        /* Для этого нужно добавить ссылку на CSS библиотеку иконок в <head> */
+        /* Например: <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css"> */
+        /* И затем использовать классы типа <i class="fas fa-coins service-icon"></i> */
+
+        /* Заполнители для иконок */
+        .icon-farm::before { content: "💰"; }
+        .icon-config::before { content: "⚙️"; }
+        .icon-pack::before { content: "🖼️"; }
+        .icon-tutorial::before { content: "💡"; }
+        .icon-account::before { content: "👤"; }
+        .icon-strategies::before { content: "📈"; }
+        .icon-mods::before { content: "🚀"; }
+        .icon-shaders::before { content: "✨"; }
+        .icon-ban::before { content: "⚖️"; }
+        .icon-build::before { content: "🏗️"; }
+        .icon-teammate::before { content: "🤝"; }
+        .icon-trap::before { content: "🚫"; }
+        .icon-base::before { content: "🏠"; }
+        .icon-launcher::before { content: "💻"; }
+        .icon-pvp::before { content: "⚔️"; }
+        .icon-yt::before { content: "📺"; }
+        .icon-compiler::before { content: "📦"; }
+        .icon-resources::before { content: "🌿"; }
+        .icon-unban::before { content: "✅"; }
+        .icon-coins::before { content: "🪙"; }
+        .icon-clan::before { content: "🛡️"; }
+        .icon-nick::before { content: "✏️"; }
+        .icon-key::before { content: "🔑"; }
+        .icon-minecoins::before { content: "💎"; }
+        .icon-cloaks::before { content: "🧥"; }
+        .icon-services::before { content: "🔧"; }
+        .icon-gamepass::before { content: "🎮"; }
+        .icon-twitch::before { content: "💜"; }
+        .icon-cheat::before { content: "🤫"; }
+
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <h1>Заработок в Minecraft: Ваш Путь к Успеху</h1>
+
+    <p>Добро пожаловать! Здесь вы найдете все, что нужно для успешного заработка и развития в мире Minecraft. Мы предлагаем широкий спектр услуг и товаров, которые помогут вам стать как игроком, так и предприимчивым создателем контента. Погрузитесь в мир возможностей!</p>
+
+    <h2>Наши Услуги и Товары</h2>
+    <ul>
+        <li class="service-item">
+            <span class="service-icon icon-farm"></span>
+            <div class="service-text"><strong>Фарминг валюты:</strong> Зарабатывайте на популярных серверах, собирая внутриигровую валюту и выгодно продавая её другим игрокам.</div>
+        </li>
+        <li class="service-item">
+            <span class="service-icon icon-config"></span>
+            <div class="service-text"><strong>Конфиги:</strong> Продавайте уникальные конфигурации для оптимизации игрового процесса, улучшая производительность и удобство.</div>
+        </li>
+        <li class="service-item">
+            <span class="service-icon icon-pack"></span>
+            <div class="service-text"><strong>Ресурс паки:</strong> Создавайте и продавайте пакеты ресурсов, которые преображают визуальное восприятие игры, добавляя новые текстуры и звуки.</div>
+        </li>
+        <li class="service-item">
+            <span class="service-icon icon-tutorial"></span>
+            <div class="service-text"><strong>Туторы по оптимизации:</strong> Обучайте других, как настроить свои игровые параметры для достижения максимальной производительности и плавности.</div>
+        </li>
+        <li class="service-item">
+            <span class="service-icon icon-account"></span>
+            <div class="service-text"><strong>Аккаунты:</strong> Продавайте аккаунты с уникальными характеристиками, редкими скинами или престижными достижениями.</div>
+        </li>
+        <li class="service-item">
+            <span class="service-icon icon-strategies"></span>
+            <div class="service-text"><strong>Способы заработка:</strong> Делитесь эксклюзивными стратегиями и секретами, как максимально эффективно зарабатывать в игре.</div>
+        </li>
+        <li class="service-item">
+            <span class="service-icon icon-mods"></span>
+            <div class="service-text"><strong>Моды:</strong> Разрабатывайте и продавайте модификации, которые добавляют новые механики, предметы и элементы в игровой мир.</div>
+        </li>
+        <li class="service-item">
+            <span class="service-icon icon-shaders"></span>
+            <div class="service-text"><strong>Шейдеры:</strong> Продавайте комплексные шейдеры для кардинального улучшения графики, освещения и атмосферы в Minecraft.</div>
+        </li>
+        <li class="service-item">
+            <span class="service-icon icon-ban"></span>
+            <div class="service-text"><strong>Обходы на баны:</strong> Предлагайте помощь и услуги по безопасному обходу блокировок и наказаний на серверах.</div>
+        </li>
+        <li class="service-item">
+            <span class="service-icon icon-build"></span>
+            <div class="service-text"><strong>Туторы на постройки:</strong> Учите игроков создавать впечатляющие сооружения, сложные механизмы и живописные базы.</div>
+        </li>
+        <li class="service-item">
+            <span class="service-icon icon-teammate"></span>
+            <div class="service-text"><strong>Тиммейт на час:</strong> Станьте надежным и опытным напарником для других игроков, готовым помочь в любом игровом аспекте.</div>
+        </li>
+        <li class="service-item">
+            <span class="service-icon icon-trap"></span>
+            <div class="service-text"><strong>Строительство фармилок:</strong> Создавайте высокоэффективные автоматические фермы для бесперебойного сбора ресурсов.</div>
+        </li>
+        <li class="service-item">
+            <span class="service-icon icon-trap"></span>
+            <div class="service-text"><strong>Строительство трапок:</strong> Проектируйте и стройте смертоносные ловушки для доминирования в PvP-сражениях.</div>
+        </li>
+        <li class="service-item">
+            <span class="service-icon icon-base"></span>
+            <div class="service-text"><strong>Строительство баз:</strong> Помогайте игрокам создавать надежные, хорошо защищенные и функциональные базы для выживания и развития.</div>
+        </li>
+        <li class="service-item">
+            <span class="service-icon icon-launcher"></span>
+            <div class="service-text"><strong>Подписки на лаунчеры:</strong> Продавайте эксклюзивные подписки на кастомные лаунчеры, открывающие доступ к дополнительным функциям и контенту.</div>
+        </li>
+        <li class="service-item">
+            <span class="service-icon icon-pvp"></span>
+            <div class="service-text"><strong>Обучение PvP:</strong> Тренируйтесь с опытными игроками, осваивая продвинутые техники боя, боевые стратегии и тактики PvP.</div>
+        </li>
+        <li class="service-item">
+            <span class="service-icon icon-base"></span>
+            <div class="service-text"><strong>Обучение строительству баз:</strong> Получайте ценные советы по проектированию, оптимизации и строительству крепких, эстетичных баз.</div>
+        </li>
+        <li class="service-item">
+            <span class="service-icon icon-yt"></span>
+            <div class="service-text"><strong>РП популярных ютуберов:</strong> Создавайте и продавайте уникальные ролевые паки, вдохновленные стилями и контентом известных стримеров и ютуберов.</div>
+        </li>
+        <li class="service-item">
+            <span class="service-icon icon-compiler"></span>
+            <div class="service-text"><strong>Сборки модов:</strong> Предлагайте готовые, тщательно собранные и протестированные сборки модов для быстрого старта и разнообразного геймплея.</div>
+        </li>
+        <li class="service-item">
+            <span class="service-icon icon-resources"></span>
+            <div class="service-text"><strong>Продажа ресурсов:</strong> Торгуйте необходимыми игровыми ресурсами — от обычных материалов до редких артефактов.</div>
+        </li>
+        <li class="service-item">
+            <span class="service-icon icon-unban"></span>
+            <div class="service-text"><strong>Разбаны:</strong> Предоставляйте услуги по восстановлению доступа к аккаунту или серверу после необоснованной блокировки.</div>
+        </li>
+        <li class="service-item">
+            <span class="service-icon icon-coins"></span>
+            <div class="service-text"><strong>Коины/токены:</strong> Продавайте различные виды внутриигровой валюты и токенов для ускорения прогресса и получения преимуществ.</div>
+        </li>
+        <li class="service-item">
+            <span class="service-icon icon-clan"></span>
+            <div class="service-text"><strong>Кланы:</strong> Создавайте, развивайте и продавайте готовые кланы для игроков, ищущих команду и сообщество.</div>
+        </li>
+        <li class="service-item">
+            <span class="service-icon icon-nick"></span>
+            <div class="service-text"><strong>Генератор ников:</strong> Предлагайте уникальные, запоминающиеся и стильные никнеймы для вашего игрового профиля.</div>
+        </li>
+        <li class="service-item">
+            <span class="service-icon icon-key"></span>
+            <div class="service-text"><strong>Ключи:</strong> Продавайте ключи доступа к эксклюзивному контенту, премиум-функциям или новым версиям игры.</div>
+        </li>
+        <li class="service-item">
+            <span class="service-icon icon-minecoins"></span>
+            <div class="service-text"><strong>Minecoins:</strong> Удобная продажа и покупка Minecoins — универсальной валюты для Майнкрафт Маркетплейс.</div>
+        </li>
+        <li class="service-item">
+            <span class="service-icon icon-cloaks"></span>
+            <div class="service-text"><strong>Плащи:</strong> Создавайте и продавайте уникальные визуальные элементы — стильные плащи для вашего персонажа.</div>
+        </li>
+        <li class="service-item">
+            <span class="service-icon icon-services"></span>
+            <div class="service-text"><strong>Услуги:</strong> Индивидуальные игровые услуги, выполняемые под заказ, для решения любых ваших задач.</div>
+        </li>
+        <li class="service-item">
+            <span class="service-icon icon-gamepass"></span>
+            <div class="service-text"><strong>Game Pass:</strong> Предлагайте доступ к эксклюзивным игровым функциям, бонусам и контенту через подписку Game Pass.</div>
+        </li>
+        <li class="service-item">
+            <span class="service-icon icon-twitch"></span>
+            <div class="service-text"><strong>Twitch Drops:</strong> Обучайте, как получать ценные внутриигровые награды и эксклюзивные предметы, просматривая стримы на Twitch.</div>
+        </li>
+        <li class="service-item">
+            <span class="service-icon icon-cheat"></span>
+            <div class="service-text"><strong>Скрытие читов:</strong> Делитесь проверенными методами безопасного использования читов, минимизируя риск блокировки аккаунта.</div>
+        </li>
+    </ul>
+
+    <p>Мы стремимся сделать ваш опыт в Minecraft максимально прибыльным и увлекательным. Если у вас есть вопросы, или вы хотите предложить новые идеи, смело обращайтесь к нам!</p>
+
+    <a href="https://funpay.com/users/16609698/" class="cta-button">Перейти на профиль</a>
+</div>
+
+</body>
+</html>
